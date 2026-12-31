@@ -14,21 +14,55 @@ const translations = {
 
     "hero.tagline": "GOOGLE ADS PERFORMANCE MARKETER · ĐÀ NẴNG",
     "hero.title": "Nguyễn Văn Cường",
-    "hero.subtitle": "Chuyên viên tối ưu Google Ads Search dựa trên dữ liệu thực tế, kiểm soát chặt rủi ro ngân sách và tập trung vào biên lợi nhuận ròng.",
+    "hero.subtitle": "Tối ưu chiến dịch Google Ads Search dựa trên số liệu thực tế, kiểm soát chi phí và giữ hiệu quả chuyển đổi ổn định.",
     "hero.ctaPrimary": "Xem kinh nghiệm",
     "hero.ctaSecondary": "Liên hệ",
 
     "kpi.budgetValue": "~308 triệu VNĐ",
     "kpi.budgetLabel": "Ngân sách (04–12/2026)",
-    "kpi.roasValue": "13.000+",
-    "kpi.roasLabel": "Tổng chuyển đổi",
-    "kpi.marketValue": "7,71%",
-    "kpi.marketLabel": "CTR trung bình (Search)",
+    "kpi.roasValue": "13.012",
+    "kpi.roasLabel": "Chuyển đổi (CVR 1,86%)",
+    "kpi.marketValue": "7,72%",
+    "kpi.marketLabel": "CTR (701.121 clicks / 9,08M hiển thị)",
     "kpi.expValue": "1,14x ROAS",
-    "kpi.expLabel": "Dương lợi nhuận sau phí",
+    "kpi.expLabel": "+42,6 triệu lợi nhuận ròng (sau phí 2%)",
 
     "cases.title": "Kinh nghiệm làm việc",
-    "exp.role": "Nhân viên Kỹ thuật Google Ads — Công ty Cổ phần Adsplus Đà Nẵng (09–12/2026) · Phòng Channel sale.",
+    "exp.role": "Nhân viên Kỹ thuật Google Ads · Adsplus Đà Nẵng (09–12/2026) · Phòng Channel sale.",
+    "exp.chart.title": "Nhịp độ chi phí & ROAS (04–12/2026)",
+    "exp.chart.note": "12/26: cuối năm giảm quy mô để bảo toàn lợi nhuận",
+    "exp.dsa.title": "Chiến dịch chủ lực: 2.860 chuyển đổi",
+    "exp.dsa.cvr": "3,00%",
+    "exp.dsa.roas": "1,71x",
+    "exp.dsa.profitLabel": "Lợi nhuận",
+    "exp.dsa.profitVal": "+27,3 triệu",
+    "exp.rsa.title": "Nhắm sát Search Intent: 1.068 chuyển đổi",
+    "exp.rsa.cvr": "10,37%",
+    "exp.rsa.roas": "1,87x",
+    "exp.rsa.profitLabel": "Lợi nhuận",
+    "exp.rsa.profitVal": "+17,7 triệu",
+    "exp.hl1": "Cắt sớm các nhóm quảng cáo kém hiệu quả theo ngày để bảo toàn ngân sách.",
+    "exp.hl2": "Lọc Search Terms định kỳ và phủ định truy vấn rác để giữ CPC ổn định.",
+    "exp.hl3": "Điều chỉnh quy mô chi tiêu theo mùa vụ, bảo vệ biên lợi nhuận ròng sau phí 2%.",
+    "exp.bento1.eyebrow": "Tổng thể (04–12/2026)",
+    "exp.bento1.title": "11 TK · 446 chiến dịch",
+    "exp.bento1.m1Label": "Ngân sách",
+    "exp.bento1.m1Val": "~307,8 triệu",
+    "exp.bento1.m2Label": "Chuyển đổi",
+    "exp.bento1.m2Val": "13.005",
+    "exp.bento1.m3Val": "1,14x",
+    "exp.bento1.m4Label": "Lợi nhuận",
+    "exp.bento1.m4Val": "+42,5 triệu",
+    "exp.bento2.eyebrow": "Nhóm OTA chủ lực",
+    "exp.bento2.title": "3 TK · 189 chiến dịch",
+    "exp.bento2.m1Label": "Chuyển đổi",
+    "exp.bento2.m1Val": "11.663",
+    "exp.bento2.m2Val": "1,29x–1,46x",
+    "exp.bento3.eyebrow": "Tài khoản đỉnh nhất",
+    "exp.bento3.title": "164 chiến dịch",
+    "exp.bento3.m1Val": "1,46x",
+    "exp.bento3.m2Val": "2,10%",
+    "exp.bento3.m3Val": "~16.324 đ",
     "cases.subtitle": "Triển khai thực tế theo dữ liệu, tập trung vào kiểm soát chi phí và lợi nhuận ròng.",
     "cases.perf.title": "Tóm tắt hiệu suất",
     "cases.perf.otaLabel": "Nhóm kênh OTA chủ lực",
@@ -49,9 +83,9 @@ const translations = {
     "cases.c1.viewBtn": "Xem phân tích chi tiết",
     "cases.c1.context": "Chạy Google Ads Search (04–12/2026) theo mô hình Performance/Affiliate cho đối tác du lịch & lưu trú tại Đông Nam Á. Trọng tâm là kiểm soát CPC và chọn lọc trang đích chuyển đổi cao theo mùa vụ.",
     "cases.c1.strategy": "Chấm điểm trang đích trước khi test ngân sách nhỏ. Gom nhóm từ khóa sát Search Intent và lọc Search Terms định kỳ để cắt truy vấn rác, bảo vệ biên lợi nhuận.",
-    "cases.c1.res1": "Tổng thể danh mục (04–12/2026): ~307,8 triệu VNĐ ngân sách, 13.005 chuyển đổi (Approved & Pending), ROAS 1,14x (+42,5 triệu VNĐ lợi nhuận ròng sau phí).",
-    "cases.c1.res2": "Nhóm kênh OTA chủ lực (3 tài khoản, 189 chiến dịch): ~196,7 triệu VNĐ chi phí, 11.663 chuyển đổi, ROAS 1,29x–1,46x (lợi nhuận +84,5 triệu VNĐ).",
-    "cases.c1.res3": "Tài khoản hiệu suất cao nhất (164 chiến dịch): đạt ROAS 1,46x, CVR 2,10%, CPA ~16.324 đ (+71,3 triệu VNĐ lợi nhuận).",
+    "cases.c1.res1": "Tổng thể danh mục (04–12/2026): ~308 triệu VNĐ ngân sách, 13.012 chuyển đổi (CVR 1,86%), ROAS 1,14x (+42,6 triệu VNĐ lợi nhuận ròng sau phí 2%).",
+    "cases.c1.res2": "Nhóm kênh OTA chủ lực (3 tài khoản, 191 chiến dịch): ~196,9 triệu VNĐ chi phí, 11.670 chuyển đổi, ROAS 1,29x–1,46x (+84,6 triệu VNĐ lợi nhuận).",
+    "cases.c1.res3": "Tài khoản đỉnh nhất (166 chiến dịch): 9.558 chuyển đổi, CVR 2,10%, CPA ~16.332 đ, ROAS 1,46x (+71,5 triệu VNĐ lợi nhuận).",
     "cases.c1.res4": "Quản trị rủi ro: chủ động thử nghiệm đa ngách (du lịch, vé sự kiện, thương mại điện tử), kiểm soát lỗ ở các kênh không hiệu quả để tập trung ngân sách vào nhóm có lãi.",
 
     "skills.title": "Kỹ năng & Công cụ",
@@ -78,21 +112,55 @@ const translations = {
 
     "hero.tagline": "GOOGLE ADS PERFORMANCE MARKETER · DA NANG",
     "hero.title": "Nguyễn Văn Cường",
-    "hero.subtitle": "Data-driven Google Ads Search specialist focused on disciplined budget control and net profit margins.",
+    "hero.subtitle": "Optimizing Google Ads Search campaigns based on real data, keeping costs disciplined and conversion performance steady.",
     "hero.ctaPrimary": "View Experience",
     "hero.ctaSecondary": "Contact",
 
     "kpi.budgetValue": "~308M VND",
     "kpi.budgetLabel": "Ad Spend (Apr–Dec 2026)",
-    "kpi.roasValue": "13,000+",
-    "kpi.roasLabel": "Total Conversions",
-    "kpi.marketValue": "7.71%",
-    "kpi.marketLabel": "Overall CTR (Search)",
+    "kpi.roasValue": "13,012",
+    "kpi.roasLabel": "Conversions (1.86% CVR)",
+    "kpi.marketValue": "7.72%",
+    "kpi.marketLabel": "CTR (701,121 clicks / 9.08M impr.)",
     "kpi.expValue": "1.14x ROAS",
-    "kpi.expLabel": "Net Profitable After Fees",
+    "kpi.expLabel": "+42.6M VND net profit (after 2% fee)",
 
     "cases.title": "Work Experience",
-    "exp.role": "Google Ads Technical Specialist — Adsplus Da Nang JSC (Sep–Dec 2026) · Channel Sales Dept.",
+    "exp.role": "Google Ads Technical Specialist · Adsplus Da Nang (Sep–Dec 2026) · Channel Sales Dept.",
+    "exp.chart.title": "Monthly Spend & ROAS Rhythm (Apr–Dec 2026)",
+    "exp.chart.note": "Dec 26: year-end scale-down to preserve profit",
+    "exp.dsa.title": "Core Campaign: 2,860 conversions",
+    "exp.dsa.cvr": "3.00%",
+    "exp.dsa.roas": "1.71x",
+    "exp.dsa.profitLabel": "Net Profit",
+    "exp.dsa.profitVal": "+27.3M VND",
+    "exp.rsa.title": "Tight Search Intent: 1,068 conversions",
+    "exp.rsa.cvr": "10.37%",
+    "exp.rsa.roas": "1.87x",
+    "exp.rsa.profitLabel": "Net Profit",
+    "exp.rsa.profitVal": "+17.7M VND",
+    "exp.hl1": "Paused underperforming ad groups daily to protect budget.",
+    "exp.hl2": "Audited Search Terms regularly and added negative keywords to keep CPC steady.",
+    "exp.hl3": "Adjusted spend by seasonality to protect net profit margins after the 2% fee.",
+    "exp.bento1.eyebrow": "Overall (Apr–Dec 2026)",
+    "exp.bento1.title": "11 Accounts · 446 Campaigns",
+    "exp.bento1.m1Label": "Ad Spend",
+    "exp.bento1.m1Val": "~307.8M VND",
+    "exp.bento1.m2Label": "Conversions",
+    "exp.bento1.m2Val": "13,005",
+    "exp.bento1.m3Val": "1.14x",
+    "exp.bento1.m4Label": "Net Profit",
+    "exp.bento1.m4Val": "+42.5M VND",
+    "exp.bento2.eyebrow": "Core OTA Cluster",
+    "exp.bento2.title": "3 Accounts · 189 Campaigns",
+    "exp.bento2.m1Label": "Conversions",
+    "exp.bento2.m1Val": "11,663",
+    "exp.bento2.m2Val": "1.29x–1.46x",
+    "exp.bento3.eyebrow": "Top-Performing Account",
+    "exp.bento3.title": "164 Campaigns",
+    "exp.bento3.m1Val": "1.46x",
+    "exp.bento3.m2Val": "2.10%",
+    "exp.bento3.m3Val": "~16,324 VND",
     "cases.subtitle": "Data-backed execution focused on cost discipline and net profitability.",
     "cases.perf.title": "Performance Snapshot",
     "cases.perf.otaLabel": "Core OTA Cluster",
@@ -113,9 +181,9 @@ const translations = {
     "cases.c1.viewBtn": "View Case Details",
     "cases.c1.context": "Ran Google Ads Search (Apr–Dec 2026) under a performance/affiliate model for a Southeast Asian travel & hospitality partner. Focused on keeping CPC disciplined and selecting high-converting landing pages by seasonality.",
     "cases.c1.strategy": "Scored landing pages before small-budget tests. Built tight intent-based keyword groups and audited Search Terms regularly to cut wasted spend and protect margins.",
-    "cases.c1.res1": "Overall portfolio (Apr–Dec 2026): ~307.8M VND spend, 13,005 conversions (Approved & Pending), 1.14x ROAS (+42.5M VND net profit after fees).",
-    "cases.c1.res2": "Core OTA cluster (3 accounts, 189 campaigns): ~196.7M VND spend, 11,663 conversions, 1.29x–1.46x ROAS (+84.5M VND profit).",
-    "cases.c1.res3": "Top-performing account (164 campaigns): 1.46x ROAS, 2.10% CVR, ~16,324 VND CPA (+71.3M VND profit).",
+    "cases.c1.res1": "Overall portfolio (Apr–Dec 2026): ~308M VND spend, 13,012 conversions (1.86% CVR), 1.14x ROAS (+42.6M VND net profit after 2% fee).",
+    "cases.c1.res2": "Core OTA cluster (3 accounts, 191 campaigns): ~196.9M VND spend, 11,670 conversions, 1.29x–1.46x ROAS (+84.6M VND profit).",
+    "cases.c1.res3": "Top-performing account (166 campaigns): 9,558 conversions, 2.10% CVR, ~16,332 VND CPA, 1.46x ROAS (+71.5M VND profit).",
     "cases.c1.res4": "Risk management: tested multiple verticals (travel, events, e-commerce), capped losses on underperforming channels, and concentrated budget on profitable clusters.",
 
     "skills.title": "Skills & Tools",
@@ -286,7 +354,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // (b) Staggered fade-up for cards & steps
     const revealTargets = document.querySelectorAll(
-      ".case-card, .skills-group"
+      ".exp-kpi-card, .exp-bento-card, .case-card, .skills-group"
     );
 
     if (revealTargets.length > 0) {
@@ -314,6 +382,45 @@ document.addEventListener("DOMContentLoaded", () => {
       );
 
       revealTargets.forEach((el) => revealObserver.observe(el));
+    }
+
+    // (c) KPI Count-Up Animation
+    const kpiCard = document.querySelector(".exp-kpi-card");
+    if (kpiCard) {
+      const kpiObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const lang = document.documentElement.lang === "en" ? "en" : "vi";
+            kpiCard.querySelectorAll("[data-count]").forEach((el) => {
+              const target = parseFloat(el.dataset.count || "0");
+              const decimals = parseInt(el.dataset.decimals || "0", 10);
+              const prefix = el.dataset.prefix || "";
+              const suffix = el.dataset[lang === "en" ? "suffixEn" : "suffixVi"] || "";
+              const duration = 900;
+              const start = performance.now();
+
+              const step = (now) => {
+                const progress = Math.min((now - start) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const current = target * eased;
+                const formatted = current.toLocaleString(lang === "en" ? "en-US" : "vi-VN", {
+                  minimumFractionDigits: decimals,
+                  maximumFractionDigits: decimals
+                });
+                el.textContent = `${prefix}${formatted}${suffix}`;
+                if (progress < 1) {
+                  requestAnimationFrame(step);
+                }
+              };
+              requestAnimationFrame(step);
+            });
+            observer.unobserve(kpiCard);
+          });
+        },
+        { threshold: 0.25 }
+      );
+      kpiObserver.observe(kpiCard);
     }
   }
 
